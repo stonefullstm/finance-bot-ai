@@ -9,9 +9,9 @@ O **Finance Bot** é uma aplicação que roda como um Bot no Telegram e por meio
 
 ## Instalação e execução
 
-1. Inicialmente, clone o repositório com o comando `git clone git@github.com:stonefullstm/finance-bot.git`
+1. Inicialmente, clone o repositório com o comando `git clone git@github.com:stonefullstm/finance-bot-ai.git`
 2. Crie um arquivo `.env` com base em `env.example`. Sendo necessário obter os tokens e demais informações de configuração constantes no arquivo.
-3. O passo a passo para criar o projeto está disponível [neste artigo](https://professorcarlos.blogspot.com/2025/11/como-criar-um-bot-telegram-para-atualizar-planilha-financeira-Google-Sheets.html)
+3. O passo a passo para criar o projeto está disponível [neste artigo]([https://professorcarlos.blogspot.com/2025/11/como-criar-um-bot-telegram-para-atualizar-planilha-financeira-Google-Sheets.html](https://professorcarlos.blogspot.com/2025/11/seu-assistente-financeiro-pessoal-no-telegram-integrando-ia-ao-bot-do-google-sheets.html))
 4. Na raiz do repositório clonado, execute:\
  `python -m venv .venv` para criar um ambiente virtual,\
  `.venv/Scripts/activate` para ativar o ambiente virtual e\
